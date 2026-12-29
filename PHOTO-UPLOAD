@@ -1,0 +1,39 @@
+Week 2 – AWS Private Photo Upload System
+
+Project Overview
+
+A cloud-based photo upload system that allows users to upload images securely to a private Amazon S3 bucket through a website.
+
+AWS Services Used
+
+- Amazon S3 – Private photo storage
+- AWS Lambda – Generates pre-signed upload URLs
+- Amazon API Gateway – Provides the upload API
+- AWS IAM – Controls permissions
+
+How It Works
+
+1. User selects a photo on the website.
+2. Website requests an upload URL from API Gateway.
+3. AWS Lambda generates a pre-signed URL.
+4. Website uploads the photo directly to the private S3 bucket.
+5. Uploaded photos are stored inside the "uploads/" folder.
+
+Security Features
+
+- S3 Block Public Access
+- Pre-signed URLs with limited validity
+- IAM permissions for controlled access
+- No AWS access keys exposed in browser code
+
+Learning Outcomes
+
+- Understanding private S3 buckets
+- Creating Lambda functions
+- Configuring API Gateway
+- Using pre-signed URLs
+- Uploading files securely from a website
+
+Project Status
+
+Photo upload successfully tested. Private access settings and URL expiry are to be verified.
